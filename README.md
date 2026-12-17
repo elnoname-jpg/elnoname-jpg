@@ -32,6 +32,10 @@ J'aime apprendre en réalisant des projets et améliorer mes compétences grâce
 Série d'exercices pour apprendre les bases du HTML, CSS et JavaScript.
 [Exercices de développement web](https://github.com/elnoname-jpg/exercices-developpement-web)
 
+Site web Fuel Finder
+rechercher des stations-service en France, comparer les prix des carburants et trouver les stations les moins chères grâce à une carte interactive.
+[Fuel Finder](https://github.com/elnoname-jpg/Fuel-Finder)
+
  Projets web
 Création d'interfaces et d'applications web avec différentes technologies.
 
